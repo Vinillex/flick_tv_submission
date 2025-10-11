@@ -1,0 +1,134 @@
+{
+  "categories": [
+    {
+      "title": "Trending Now",
+      "videos": [
+        {
+          "id": 1,
+          "name": "Dark",
+          "description": "A mind-bending time-travel mystery unraveling secrets across generations.",
+          "thumbnail": "https://image.tmdb.org/t/p/original/4SbCVL3zx1HbSsT0aQWBHaN0RWa.jpg",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": 2,
+          "name": "The Boys",
+          "description": "Superheroes gone rogue in a gritty, satirical world of chaos and power.",
+          "thumbnail": "https://oyster.ignimgs.com/wordpress/stg.ign.com/2020/08/Homelander-Clean.jpg",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+        },
+        {
+          "id": 3,
+          "name": "Stranger Things",
+          "description": "A supernatural thriller set in the nostalgic 80s with a group of kids uncovering dark secrets.",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMDZkYmVhNjMtNWU4MC00MDQxLWE3MjYtZGMzZWI1ZjhlOWJmXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_.jpg",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+        }
+      ]
+    },
+    {
+      "title": "Action & Adventure",
+      "videos": [
+        {
+          "id": 4,
+          "name": "Man vs Wild",
+          "description": "Bear Grylls takes on nature's toughest challenges in this wild survival adventure.",
+          "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/8afecd193709329.Y3JvcCwxNTUyLDEyMTQsMTgwLDA.jpg",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        },
+        {
+          "id": 5,
+          "name": "Extraction",
+          "description": "A mercenary embarks on a deadly rescue mission through the streets of Dhaka.",
+          "thumbnail": "https://rukminim2.flixcart.com/image/480/480/kph8h3k0/poster/z/z/m/large-netflix-s-extraction-movie-poster-non12x18no1x0192-original-imag3pb38bcpwj6s.jpeg?q=90",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+        },
+        {
+          "id": 6,
+          "name": "John Wick",
+          "description": "A retired assassin seeks vengeance after the loss of his beloved dog.",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMTU2NjA1ODgzMF5BMl5BanBnXkFtZTgwMTM2MTI4MjE@._V1_.jpg",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+        }
+      ]
+    },
+    {
+      "title": "Sci-Fi & Fantasy",
+      "videos": [
+        {
+          "id": 7,
+          "name": "Interstellar",
+          "description": "Explorers venture through a wormhole in space to ensure humanity's survival.",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BZjdkOTU3MDktN2IxOS00OGEyLWFmMjktY2FiMmZkNWIyODZiXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"
+        },
+        {
+          "id": 8,
+          "name": "The Mandalorian",
+          "description": "A lone bounty hunter navigates the outer reaches of the galaxy far from the authority of the New Republic.",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BZDhlMzY0ZGItZTcyNS00ZTAxLWIyMmYtZGQ2ODg5OWZiYmJkXkEyXkFqcGdeQXVyODkzNTgxMDg@._V1_.jpg",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
+        },
+        {
+          "id": 9,
+          "name": "Blade Runner 2049",
+          "description": "A young blade runner unearths a long-buried secret that challenges society's structure.",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BNzA1Njg4NzYxOV5BMl5BanBnXkFtZTgwODk5NjU3MzI@._V1_.jpg",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4"
+        }
+      ]
+    },
+    {
+      "title": "Comedy",
+      "videos": [
+        {
+          "id": 10,
+          "name": "Brooklyn Nine-Nine",
+          "description": "Detectives of Brooklyn's 99th precinct handle crime with humor and heart.",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BNzVkYWY4NzYtMWFlZi00YzkwLThhZDItZjcxYTU4ZTMzMDZmXkEyXkFqcGdeQXVyODUxOTU0OTg@._V1_.jpg",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"
+        },
+        {
+          "id": 11,
+          "name": "The Office",
+          "description": "A mockumentary on the everyday lives of office employees working at Dunder Mifflin.",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMDNkOTE4NDQtMTNmYi00MWE0LWE4ZTktYTc0NzhhNWIzNzJiXkEyXkFqcGdeQXVyMzQ2MDI5NjU@._V1_.jpg",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": 12,
+          "name": "Friends",
+          "description": "Six friends in New York navigate love, life, and laughter together.",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BNDVkYjU0MzctMWRmZi00NTkxLTgwZWEtOWVhYjZlYjllYmU4XkEyXkFqcGdeQXVyNTA4NzY1MzY@._V1_.jpg",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+        }
+      ]
+    },
+    {
+      "title": "Documentaries",
+      "videos": [
+        {
+          "id": 13,
+          "name": "Our Planet",
+          "description": "A stunning exploration of Earth's diverse habitats narrated by David Attenborough.",
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/f8/Our_Planet_%28Netflix%29_-_Series_Cover_Artwork.jpg",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        },
+        {
+          "id": 14,
+          "name": "The Social Dilemma",
+          "description": "Tech insiders reveal the dark side of social media and its impact on humanity.",
+          "thumbnail": "https://i.pinimg.com/736x/b1/8c/f2/b18cf272c53c0cae6b35e7d7aee8d974.jpg",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+        },
+        {
+          "id": 15,
+          "name": "Free Solo",
+          "description": "A breathtaking story of Alex Honnold's attempt to free climb El Capitan.",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJeBasKAWBa9oqdIAQSAb_ZfV0SWO5sMf2Fg&s",
+          "url": "https://www.learningcontainer.com/wp-content/uploads/2020/05/sample-mp4-file.mp4"
+        }
+      ]
+    }
+  ]
+}
